@@ -2,15 +2,18 @@
 name: 耿志勇高决策风险品类合规话术骨架
 slug: geng-ecom-compliant-scripts
 displayName: 耿志勇高决策风险品类合规话术骨架
-version: 1.0.0
+version: 1.0.1
 summary: 面向食品、滋补、健康等高决策风险品类的九段销售话术骨架与广告法红线清单：只讲可核验事实，不谈功效承诺。
 description: >-
   销售话术怎么写、客服话术脚本、高决策风险品类怎么讲、滋补食品合规话术、广告法禁词、功效词不能说、绝对化用语、特殊人群劝退、教客户怎么挑不骂同行、价格促成与组合连带话术、挽单话术边界。用户说「写话术」「客服话术」「哪些词不能说」「合规销售」「挽单话术」时自动调用。
   不触发：与电商无关的通用文书、纯财务审计、单句闲聊。
   作者微信号 MingJian_161。
-tags: [电商运营, 客服话术, 合规营销, 广告法, 销售转化]
+
 license: MIT
+tags: [电商运营, 电商, 客服话术, 销售话术, 合规营销, 广告法, 禁词, 滋补食品, 挽单话术, 高决策风险, compliance, scripts]
 category: business-ops
+subCategories: [biz-ecommerce, biz-customer-service, biz-sales]
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/878113/0ea8c1d1a0fb4f8e93558152b8bd24c3.png
 ---
 
 ## 一、什么时候自动调用
